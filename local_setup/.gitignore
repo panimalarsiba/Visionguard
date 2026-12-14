@@ -1,0 +1,25 @@
+# Never commit live secrets or runtime data
+config/config.yml
+config/.jwt_secret
+config/frigate.db*
+config/config-backup.tgz
+config/model_cache/
+config/latest*.jpg
+config/backup.db
+config/backup_config.yaml
+config/config.yml.bak*
+config/config.yml.pre_*
+config/config.fileinput.bak
+config/config.pre_delete_test
+config/.runtime_state.json*
+config/.search_stats.json
+config/.exports
+config/.vacuum
+mosquitto/config/passwd
+mosquitto/data/
+mosquitto/log/
+media/recordings/
+media/clips/
+media/exports/
+docker-compose.yml.bak*
+config.broken/

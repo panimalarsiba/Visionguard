@@ -1,0 +1,4 @@
+# Example only. Create the real file on your machine, never commit it:
+#   mosquitto_passwd -c mosquitto/config/passwd frigate
+# Then set the same password in config/config.yml (mqtt.password).
+frigate:$7$101$CHANGE_ME_HASH_DO_NOT_USE_THIS_LINE
